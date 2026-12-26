@@ -46,7 +46,11 @@ footer{background:#29251f;color:#f5eee2;padding:36px 22px;text-align:center}.foo
 <div style="display:flex;gap:8px;align-items:center"><button class="admin-open" onclick="openAdmin()">ADMIN</button><button class="menu" onclick="document.getElementById('navlinks').classList.toggle('show')">MENU</button></div>
 </div></header>
 <main id="home">
-<section class="hero"><div class="hero-inner"><div class="hero-copy"><div class="eyebrow">DESIGN & DWELL · EST. WITH LOVE</div><h1>Made for you.<br>Made to last.</h1><p>Thoughtfully designed jewellery and personalised gifts, created around your story, your style and your special moments.</p><a class="btn gold" href="#shop">Explore Collection</a><a class="btn outline" href="#custom">Create Your Own</a></div></div></section>
+<section class="hero" style="padding:0;margin:0;">
+  <img src="poster.jpg"
+       alt="DESIGN & DWELL"
+       style="display:block;width:100%;height:auto;">
+</section>
 <section class="section"><div class="section-head"><div class="eyebrow">EXPLORE OUR WORLD</div><h2>Something Meaningful</h2><p>Discover a piece that feels like yours.</p></div>
 <div class="categories"><div class="category"><h3>Jewellery</h3><p>Everyday elegance and timeless keepsakes.</p><a href="#shop" onclick="setFilter('jewellery')">Explore Jewellery →</a></div><div class="category" id="gifts"><h3>Personalised Gifts</h3><p>Made personal for the people who matter.</p><a href="#shop" onclick="setFilter('gifts')">Explore Gifts →</a></div></div></section>
 <section class="section" id="shop"><div class="section-head"><div class="eyebrow">THE COLLECTION</div><h2>Shop Our Collection</h2><p>Choose a design, then make it yours.</p></div>
